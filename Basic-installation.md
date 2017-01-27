@@ -1,5 +1,5 @@
-Intended audience: people starting out with either Romanesco or MODX
-Expected duration: 30 minutes
+Intended audience: people starting out with either Romanesco or MODX  
+Expected duration: 30 minutes  
 Document type: tutorial
 
 What you'll need to get started:
